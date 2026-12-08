@@ -1,2 +1,19 @@
-# PPS-self-learning
-C Programming &amp; Problem Solving Self-Learning Module
+
+# PPS Self-Learning Module
+
+Welcome to my Programming Through Problem Solving (PPS) repository.
+
+## Student Details
+- Student Name: Samruddhi sunil Bolke
+- Roll Number : 95
+- Course: B.Tech Computer Science (AI & ML)
+- Division : F
+
+## Repository Structure
+- assignment1_a.c - Syntax Error Debugging
+- assignment1_b.c - Logical Error Debugging
+- assignment1_c.c - Infinite Loop Debugging
+- assignment2.c - File Handling
+- assignment3.c - Multiple Student Records
+- assignment5.c - AI Code Documentation
+  
