@@ -17,12 +17,5 @@ Welcome to my Programming Through Problem Solving (PPS) repository.
 - assignment2.c - File Handling
 - assignment3.c - Multiple Student Records
 - assignment5.c - AI Code Documentation
+
   
-
-Requirements
-
-- GCC Compiler
-- C programming environment
-- Basic knowledge of C programming
-
-Note: Repeat the same steps for other ".c" files by replacing the filename.
